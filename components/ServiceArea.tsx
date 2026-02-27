@@ -27,7 +27,7 @@ export default function ServiceArea() {
           </h2>
           <p className="text-lg sm:text-xl text-gray-600 max-w-3xl mx-auto">
             Proudly serving the greater Missoula Montana area and surrounding communities. 
-            Don't see your city listed? Give us a call—we may still service your area!
+            Don't see your city listed? Give me a call—I may still service your area!
           </p>
         </div>
 

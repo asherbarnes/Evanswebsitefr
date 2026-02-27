@@ -4,25 +4,25 @@ export default function Testimonials() {
       name: 'Sarah Johnson',
       location: 'Missoula, MT',
       rating: 5,
-      text: 'Outstanding service! They\'ve been taking care of our lawn for over a year, and it looks better than ever. Professional, reliable, and always on time.',
+      text: 'Outstanding service! Evan\'s been taking care of our lawn for over a year, and it looks better than ever. Professional, reliable, and always on time.',
     },
     {
       name: 'Michael Chen',
       location: 'Lolo, MT',
       rating: 5,
-      text: 'I was hesitant to hire a lawn service, but these guys exceeded my expectations. The attention to detail is remarkable, and they really care about the quality of their work.',
+      text: 'I was hesitant to hire a lawn service, but Evan exceeded my expectations. The attention to detail is remarkable, and he really cares about the quality of his work.',
     },
     {
       name: 'Emily Rodriguez',
       location: 'Frenchtown, MT',
       rating: 5,
-      text: 'Best decision I made this year! My lawn has never looked this good. The team is friendly, trustworthy, and always leaves everything spotless.',
+      text: 'Best decision I made this year! My lawn has never looked this good. He\'s friendly, trustworthy, and always leaves everything spotless.',
     },
     {
       name: 'David Thompson',
       location: 'Missoula, MT',
       rating: 5,
-      text: 'Consistent, professional service at a fair price. They show up when they say they will, and the results speak for themselves. Highly recommend!',
+      text: 'Consistent, professional service at a fair price. He shows up when he says he will, and the results speak for themselves. Highly recommend!',
     },
   ]
 
@@ -35,10 +35,10 @@ export default function Testimonials() {
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 mb-4">
-            What Our Customers Say
+            What Customers Say
           </h2>
           <p className="text-lg sm:text-xl text-gray-600 max-w-3xl mx-auto">
-            Don't just take our word for it—hear from satisfied customers in your neighborhood.
+            Don't just take my word for it—hear from satisfied customers in your neighborhood.
           </p>
         </div>
 

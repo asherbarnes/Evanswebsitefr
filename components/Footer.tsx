@@ -15,12 +15,11 @@ export default function Footer() {
             />
             <p className="text-gray-400">
               Professional lawn mowing and maintenance services you can trust. 
-              Licensed, insured, and committed to excellence.
             </p>
           </div>
 
           <div>
-            <h3 className="text-xl font-bold mb-4">Contact Us</h3>
+            <h3 className="text-xl font-bold mb-4">Contact</h3>
             <ul className="space-y-2 text-gray-400">
               <li>
                 <a href="tel:+14068809784" className="hover:text-white transition-colors">
@@ -54,7 +53,7 @@ export default function Footer() {
 
         <div className="border-t border-gray-800 pt-8 text-center text-gray-400 text-sm">
           <p>&copy; {new Date().getFullYear()} Grizzly Lawn. All rights reserved.</p>
-          <p className="mt-2">Licensed & Insured | Privacy Policy | Terms of Service</p>
+          <p className="mt-2"> Privacy Policy | Terms of Service</p>
         </div>
       </div>
     </footer>

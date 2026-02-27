@@ -2,12 +2,12 @@ export default function WhyChooseUs() {
   const features = [
     {
       title: 'Licensed & Insured',
-      description: 'Fully licensed and insured for your peace of mind. We carry comprehensive liability insurance.',
+      description: 'Fully licensed and insured for your peace of mind. I carry comprehensive liability insurance.',
       icon: '✓',
     },
     {
       title: 'Reliable Service',
-      description: 'Count on us to show up on time, every time. Consistent service you can depend on season after season.',
+      description: 'Count on me to show up on time, every time. Consistent service you can depend on season after season.',
       icon: '✓',
     },
     {
@@ -22,12 +22,12 @@ export default function WhyChooseUs() {
     },
     {
       title: 'Satisfaction Guaranteed',
-      description: 'We stand behind our work. If you\'re not happy, we\'ll make it right—no questions asked.',
+      description: 'I stand behind my work. If you\'re not happy, I\'ll make it right—no questions asked.',
       icon: '✓',
     },
     {
       title: 'Flexible Scheduling',
-      description: 'We work around your schedule. Regular service plans that fit your lifestyle and budget.',
+      description: 'I work around your schedule. Regular service plans that fit your lifestyle and budget.',
       icon: '✓',
     },
   ]
@@ -41,10 +41,10 @@ export default function WhyChooseUs() {
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 mb-4">
-            Why Choose Us
+            Why Choose Me
           </h2>
           <p className="text-lg sm:text-xl text-gray-600 max-w-3xl mx-auto">
-            We're not just another lawn care company. We're your neighbors, committed to delivering 
+            I'm not just another lawn care company. I'm your neighbor, committed to delivering 
             exceptional service and building lasting relationships with every client.
           </p>
         </div>

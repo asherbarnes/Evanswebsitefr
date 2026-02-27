@@ -7,10 +7,10 @@ export default function ContactPage() {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 mb-4">
-              Contact Us
+              Contact
             </h1>
             <p className="text-lg sm:text-xl text-gray-600 max-w-3xl mx-auto">
-              Get in touch with us to schedule a free quote or ask any questions about our services.
+              Get in touch with me to schedule a free quote or ask any questions about my services.
             </p>
           </div>
 
@@ -31,7 +31,7 @@ export default function ContactPage() {
                   (406) 880-9784
                 </a>
                 <p className="text-gray-600">
-                  Call us during business hours for immediate assistance
+                  Call during business hours for immediate assistance
                 </p>
               </div>
 
@@ -50,7 +50,7 @@ export default function ContactPage() {
                   pyronevan@gmail.com
                 </a>
                 <p className="text-gray-600">
-                  Send us an email and we'll respond within 24 hours
+                  Send me an email and I'll respond within 24 hours
                 </p>
               </div>
             </div>

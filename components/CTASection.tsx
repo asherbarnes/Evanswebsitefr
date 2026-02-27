@@ -17,7 +17,7 @@ export default function CTASection() {
           Ready to Transform Your Lawn?
         </h2>
         <p className="text-lg sm:text-xl mb-8 text-primary-50">
-          Join hundreds of satisfied customers who trust us with their lawn care needs. 
+          Join hundreds of satisfied customers who trust me with their lawn care needs. 
           Get started today with a free, no-obligation quote.
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center">

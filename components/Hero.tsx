@@ -34,8 +34,7 @@ export default function Hero() {
             <span className="block text-primary-200 mt-2">You Can Trust</span>
           </h1>
           <p className="mt-6 text-lg sm:text-xl md:text-2xl max-w-3xl mx-auto text-primary-50">
-            Transform your outdoor space with our expert lawn mowing and maintenance services. 
-            Licensed, insured, and committed to excellence.
+            Transform your outdoor space with expert lawn mowing and maintenance services. 
           </p>
           <div className="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
             <button

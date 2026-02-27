@@ -32,8 +32,8 @@ export default function PastWorkPage() {
               Past Work
             </h1>
             <p className="text-lg sm:text-xl text-gray-600 max-w-3xl mx-auto">
-              Take a look at some of our recent lawn care projects. We take pride in delivering 
-              exceptional results for every property we service.
+              Take a look at some of my recent lawn care projects. I take pride in delivering 
+              exceptional results for every property I service.
             </p>
           </div>
 

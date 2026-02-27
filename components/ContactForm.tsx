@@ -70,19 +70,19 @@ export default function ContactForm() {
             Get Your Free Quote
           </h2>
           <p className="text-lg sm:text-xl text-gray-600">
-            Fill out the form below and we'll get back to you within 24 hours with a customized quote.
+            Fill out the form below and I'll get back to you within 24 hours with a customized quote.
           </p>
         </div>
 
         <form onSubmit={handleSubmit} className="bg-gray-50 rounded-lg p-6 sm:p-8 shadow-lg">
           {submitStatus === 'success' && (
             <div className="mb-6 p-4 bg-green-100 border border-green-400 text-green-700 rounded-lg">
-              Thank you! We've received your request and will contact you shortly.
+              Thank you! I've received your request and will contact you shortly.
             </div>
           )}
           {submitStatus === 'error' && (
             <div className="mb-6 p-4 bg-red-100 border border-red-400 text-red-700 rounded-lg">
-              There was an error submitting your request. Please try again or call us directly.
+              There was an error submitting your request. Please try again or call me directly.
             </div>
           )}
 
@@ -163,7 +163,7 @@ export default function ContactForm() {
               value={formData.message}
               onChange={handleChange}
               className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-primary-500 outline-none transition resize-none"
-              placeholder="Tell us about your lawn care needs, preferred service schedule, or any specific requirements..."
+              placeholder="Tell me about your lawn care needs, preferred service schedule, or any specific requirements..."
             />
           </div>
 

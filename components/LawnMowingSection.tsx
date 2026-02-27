@@ -35,7 +35,7 @@ export default function LawnMowingSection() {
           </h2>
           <p className="text-lg sm:text-xl text-gray-600 max-w-3xl mx-auto">
             Professional lawn mowing tailored to your property's needs. 
-            We combine precision cutting with consistent service to give you a lawn you can be proud of.
+            I combine precision cutting with consistent service to give you a lawn you can be proud of.
           </p>
         </div>
 

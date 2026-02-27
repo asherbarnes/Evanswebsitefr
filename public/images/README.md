@@ -4,15 +4,16 @@ To see the background images on the website, please add the following image file
 
 ## Required Images:
 
-1. **hero-lawn.jpg** - A beautiful house with a well-maintained lawn (for the homepage hero section)
-2. **about-property.jpg** - A residential property (for the About page)
-3. **mowing-services.jpg** - A lawn mowing scene or freshly mowed lawn (for the Lawn Mowing section)
-4. **well-maintained-lawn.jpg** - A vibrant green, well-maintained lawn (for the Why Choose Us section)
-5. **service-area-lawn.jpg** - A suburban lawn scene (for the Service Area section)
-6. **testimonials-lawn.jpg** - A well-maintained lawn (for the Testimonials section)
-7. **contact-property.jpg** - A nice residential property (for the Contact Form section)
-8. **contact-page-lawn.jpg** - A lawn scene (for the Contact page)
-9. **cta-lawn.jpg** - A beautiful lawn (for the Call-to-Action section)
+1. **owner.jpg** - A photo of the business owner, Evan Pyron (for the About Us page). Recommended: square or portrait, at least 400×400px
+2. **hero-lawn.jpg** - A beautiful house with a well-maintained lawn (for the homepage hero section)
+3. **about-property.jpg** - A residential property (for the About page)
+4. **mowing-services.jpg** - A lawn mowing scene or freshly mowed lawn (for the Lawn Mowing section)
+5. **well-maintained-lawn.jpg** - A vibrant green, well-maintained lawn (for the Why Choose Us section)
+6. **service-area-lawn.jpg** - A suburban lawn scene (for the Service Area section)
+7. **testimonials-lawn.jpg** - A well-maintained lawn (for the Testimonials section)
+8. **contact-property.jpg** - A nice residential property (for the Contact Form section)
+9. **contact-page-lawn.jpg** - A lawn scene (for the Contact page)
+10. **cta-lawn.jpg** - A beautiful lawn (for the Call-to-Action section)
 
 ## Image Requirements:
 
